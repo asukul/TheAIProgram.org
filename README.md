@@ -9,6 +9,8 @@ Every assignment comes in two versions:
 
 **How to use:** click a badge below — the notebook opens in Google Colab (free, runs in any browser on any OS, nothing to install). To keep your work, use *File → Save a copy in Drive*. Course students: to get credit, paste your completed code back into the assignment on [theaiprogram.org](https://theaiprogram.org).
 
+> **Tip:** Ctrl+click (Cmd+click on Mac) a badge to open the notebook in a new browser tab.
+
 **Teachers:** these notebooks are designed to be reused. Fork this repo, adapt the notebooks for your students, and pair them with the course materials at theaiprogram.org.
 
 ## Machine Learning Basics
